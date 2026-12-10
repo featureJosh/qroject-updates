@@ -2,5 +2,15 @@
 <rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
     <channel>
         <title>Qroject</title>
+        <item>
+            <title>0.2.0</title>
+            <pubDate>Thu, 10 Dec 2026 17:16:53 -0500</pubDate>
+            <sparkle:version>2</sparkle:version>
+            <sparkle:shortVersionString>0.2.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[Everything in your work inbox now lands in your list on its own, including Trello, Notion and website notifications. Updates install when you close your laptop. Open in Gmail for the daily update.
+]]></description>
+            <enclosure url="https://featurejosh.github.io/qroject-updates/Qroject-0.2.0.zip" length="14700633" type="application/octet-stream" sparkle:edSignature="x2c5ATwRDbSKFyRYV+BcPZi/Ex3bCfER5BQjBIQNRxjgCEbssy+mXIlyJYjTE8xfo7Qk4ncEu3dy6NQLjSmSAA=="/>
+        </item>
     </channel>
 </rss>
