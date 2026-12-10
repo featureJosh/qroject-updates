@@ -3,6 +3,19 @@
     <channel>
         <title>Qroject</title>
         <item>
+            <title>0.2.1</title>
+            <pubDate>Thu, 10 Dec 2026 17:32:33 -0500</pubDate>
+            <sparkle:version>3</sparkle:version>
+            <sparkle:shortVersionString>0.2.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[Setup now shows until it's finished, even when your tracker was brought in beforehand.
+]]></description>
+            <enclosure url="https://featurejosh.github.io/qroject-updates/Qroject-0.2.1.zip" length="14700694" type="application/octet-stream" sparkle:edSignature="YYunYRGkWwYYZ8ke2tmI7PdZjSAYUGDZbTHS0uRjv34xIaQu8Meh4g09rrvakAW/VReFp7em0e/bpS2xl6r+Bw=="/>
+            <sparkle:deltas>
+                <enclosure url="https://featurejosh.github.io/qroject-updates/Qroject3-2.delta" sparkle:deltaFrom="2" length="521706" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976336" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="9rcKMYu79was+5DjfOyRNsOmp6O4hfSIvYWmLh5j78CW7LBzzbQaNgbzM4fqfxDu4yTxhzATi0/kh+cfQifHCg=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>0.2.0</title>
             <pubDate>Thu, 10 Dec 2026 17:16:53 -0500</pubDate>
             <sparkle:version>2</sparkle:version>
