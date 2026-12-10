@@ -3,6 +3,20 @@
     <channel>
         <title>Qroject</title>
         <item>
+            <title>0.2.2</title>
+            <pubDate>Thu, 10 Dec 2026 17:42:44 -0500</pubDate>
+            <sparkle:version>4</sparkle:version>
+            <sparkle:shortVersionString>0.2.2</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[The sidebar works again: every section can be opened.
+]]></description>
+            <enclosure url="https://featurejosh.github.io/qroject-updates/Qroject-0.2.2.zip" length="14697599" type="application/octet-stream" sparkle:edSignature="1yIfe2y91a+Ow5Woj9sn4khBQck6VpdgL5JzXlo+O9+kAsJJAdR6mWEQjX6MF2erfGWT2vlKynV5krXcthABCA=="/>
+            <sparkle:deltas>
+                <enclosure url="https://featurejosh.github.io/qroject-updates/Qroject4-3.delta" sparkle:deltaFrom="3" length="609930" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976336" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="fIZJ+9n27sMm5TuhOjg7D7qgK+kNG+HLshAA0c5S4Hm7afUk6enfjISqQisyP899K9SzIg/Q6fs3/6x5WGXFCQ=="/>
+                <enclosure url="https://featurejosh.github.io/qroject-updates/Qroject4-2.delta" sparkle:deltaFrom="2" length="641294" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976336" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="nDePwmAURCFGjkB/vxF3cf1jTZ2PGnpHg4DT6CYh5AiSd3ySPZWUMXTw9Rs0SZuuz6vC9y0z4L9PGEVdXFiEDw=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>0.2.1</title>
             <pubDate>Thu, 10 Dec 2026 17:32:33 -0500</pubDate>
             <sparkle:version>3</sparkle:version>
